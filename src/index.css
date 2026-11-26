@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cruzeiro: #0033a0;
+  --color-cruzeiro-escuro: #001a57;
+  --color-cruzeiro-claro: #e8eefb;
+}
