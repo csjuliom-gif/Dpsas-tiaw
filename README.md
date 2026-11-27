@@ -17,7 +17,7 @@ Depois é só abrir o endereço que aparece no terminal (geralmente http://local
 
 ## O que eu fiz
 
-- Tipo `Transacao` com `tipo` sendo 'receita' ou 'despesa' e `categoria` com as minhas categorias: trabalho, transporte, lanche, games, futebol, faculdade e outros.
+- Tipo `Transacao` com `tipo` sendo 'receita' ou 'despesa' e `categoria` com as minhas categorias: salário, casa, alimentação, transporte, lazer e outros.
 - Formulário controlado com validação: a descrição precisa ter pelo menos 3 letras e o valor precisa ser maior que zero. As mensagens de erro aparecem embaixo dos campos.
 - Dá para marcar uma transação como paga (ou recebida) e remover. Tudo feito sem alterar o array direto, usando `map`, `filter` e `...`.
 - O resumo de receitas, despesas e saldo é calculado a partir da lista, sem useState para os totais. O saldo fica vermelho quando é negativo.

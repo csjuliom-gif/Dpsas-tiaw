@@ -9,7 +9,7 @@ type FormTransacaoProps = {
 export function FormTransacao({ onAdicionar }: FormTransacaoProps) {
   const [descricao, setDescricao] = useState('')
   const [valor, setValor] = useState('')
-  const [categoria, setCategoria] = useState<Categoria>('lanche')
+  const [categoria, setCategoria] = useState<Categoria>('alimentação')
   const [tipo, setTipo] = useState<TipoTransacao>('despesa')
   const [enviado, setEnviado] = useState(false)
 
@@ -45,7 +45,7 @@ export function FormTransacao({ onAdicionar }: FormTransacaoProps) {
         <input
           value={descricao}
           onChange={(e) => setDescricao(e.target.value)}
-          placeholder="Ex.: Lanche da cantina"
+          placeholder="Ex.: Conta de água"
           className="mt-1 w-full rounded border px-3 py-2 focus:outline-2 focus:outline-cruzeiro"
         />
         {enviado && descricaoInvalida && (

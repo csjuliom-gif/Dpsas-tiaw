@@ -1,7 +1,7 @@
 
 export type TipoTransacao = 'receita' | 'despesa'
 
-export type Categoria = 'trabalho' | 'transporte' | 'lanche' | 'games' | 'futebol' | 'faculdade' | 'outros'
+export type Categoria = 'salário' | 'casa' | 'alimentação' | 'transporte' | 'lazer' | 'outros'
 
 export type Transacao = {
   id: string
